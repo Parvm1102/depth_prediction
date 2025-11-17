@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+.venv/
+.idea/
+.vscode/
+.DS_Store  
+*.png
+checkpoints/
+depth_vis/
+video_depth_vis/
+*.pth
